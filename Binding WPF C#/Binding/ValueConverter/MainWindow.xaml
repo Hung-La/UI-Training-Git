@@ -1,0 +1,26 @@
+﻿<Window x:Class="ValueConverter.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ValueConverter"
+        xmlns:convert="clr-namespace:ValueConverter"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel>
+        <StackPanel.Resources>
+            <convert:AgeConverter x:Key="AgeConverter"></convert:AgeConverter>
+        </StackPanel.Resources>
+
+        <DatePicker x:Name="dpkDate"></DatePicker>
+        <TextBox x:Name="Tx" Text="{Binding ElementName=dpkDate, Path=SelectedDate, Converter={StaticResource AgeConverter}}"></TextBox>
+        <TextBox x:Name="TXT_Test" Text="{Binding TextTest, UpdateSourceTrigger=PropertyChanged}"></TextBox>
+        <TextBlock Text="{Binding ElementName=TXT_Test, Path=Text}"></TextBlock>
+
+        <TextBox x:Name="TXT_Test2" TextChanged="TXT_Test2_TextChanged" ></TextBox>
+        <Border BorderThickness="2" BorderBrush="Black">
+            <TextBox Text="{Binding TestText2}"></TextBox>
+        </Border>
+        
+    </StackPanel>
+</Window>

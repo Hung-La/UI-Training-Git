@@ -1,0 +1,71 @@
+﻿<Window x:Class="CustomUserControl.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CustomUserControl"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <local:UserControl_CustomUserControl
+            Grid.Column="0"
+            Color="Yellow"
+            Description="The most basic tier"
+            JoinClick="CustomUserControl_JoinBasicClick">
+            <local:UserControl_CustomUserControl.Header>
+                <TextBlock 
+                    Text="Basic"
+                    FontSize="24"
+                    HorizontalAlignment="Center">
+                    
+                </TextBlock>
+            </local:UserControl_CustomUserControl.Header>
+        </local:UserControl_CustomUserControl>
+
+        <local:UserControl_CustomUserControl
+            Grid.Column="1"
+            Color="Blue"
+            Description="The Harder tier"
+            JoinClick="CustomUserControl_JoinProClick">
+            <local:UserControl_CustomUserControl.Header>
+                <TextBlock 
+                    Text="Pro"
+                    FontSize="24"
+                    HorizontalAlignment="Center">
+
+                </TextBlock>
+            </local:UserControl_CustomUserControl.Header>
+        </local:UserControl_CustomUserControl>
+
+        <local:UserControl_CustomUserControl
+            Grid.Column="2"
+            Color="Green"
+            Description="The best tier"
+            JoinClick="CustomUserControl_JoinEnteriseClick">
+            <local:UserControl_CustomUserControl.Header>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition></ColumnDefinition>
+                        <ColumnDefinition></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock 
+                        Grid.Column="0"
+                        Text="Enterise"
+                        FontSize="24"
+                        HorizontalAlignment="Center">
+
+                    </TextBlock>
+                    <Image Grid.Column="1" Source="/ModelX 3D.jpg" Height="30"></Image>
+                </Grid>
+            </local:UserControl_CustomUserControl.Header>
+        </local:UserControl_CustomUserControl>
+
+    </Grid>
+</Window>

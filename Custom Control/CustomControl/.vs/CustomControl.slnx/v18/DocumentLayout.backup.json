@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\customusercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\customusercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\customcontrol\\usercontrol_customusercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|solutionrelative:customcontrol\\usercontrol_customusercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\customcontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|solutionrelative:customcontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\customcontrol\\usercontrol_customusercontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|solutionrelative:customcontrol\\usercontrol_customusercontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\customusercontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\customusercontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\customcontrol\\modelx 3d.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|solutionrelative:customcontrol\\modelx 3d.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\customcontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4756961B-0D04-7726-E17B-774DAEA0ACF3}|CustomControl\\CustomUserControl.csproj|solutionrelative:customcontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\async command\\asynccommand\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|solutionrelative:async command\\asynccommand\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\async command\\asynccommand\\asynccommandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|solutionrelative:async command\\asynccommand\\asynccommandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\async command\\asynccommand\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|solutionrelative:async command\\asynccommand\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\async command\\asynccommand\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|solutionrelative:async command\\asynccommand\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\async command\\asynccommand\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75A80585-940E-4AEB-8F34-6D65F0B1FA8B}|Async Command\\AsyncCommand\\AsyncCommand.csproj|solutionrelative:async command\\asynccommand\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|d:\\dropbox\\tateapac\\customized pan\\ui training\\custom control\\customcontrol\\dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{32B8A835-8D8F-40C0-A154-032194341547}|DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj|solutionrelative:dependencyproperty_usercontrol\\dependencyproperty_usercontrol\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DependencyProperty_UserControl",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-08T08:28:17.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CustomControl\\MainWindow.xaml",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\MainWindow.xaml*",
+              "RelativeToolTip": "CustomControl\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T16:43:23.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserControl_CustomUserControl.xaml.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\UserControl_CustomUserControl.xaml.cs",
+              "RelativeDocumentMoniker": "CustomControl\\UserControl_CustomUserControl.xaml.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\UserControl_CustomUserControl.xaml.cs",
+              "RelativeToolTip": "CustomControl\\UserControl_CustomUserControl.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAD4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:42:45.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserControl_CustomUserControl.xaml",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\UserControl_CustomUserControl.xaml",
+              "RelativeDocumentMoniker": "CustomControl\\UserControl_CustomUserControl.xaml",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\UserControl_CustomUserControl.xaml",
+              "RelativeToolTip": "CustomControl\\UserControl_CustomUserControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T16:42:39.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\BaseViewModel.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\BaseViewModel.cs",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\BaseViewModel.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T15:13:17.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginCommand.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\LoginCommand.cs",
+              "RelativeDocumentMoniker": "Async Command\\AsyncCommand\\LoginCommand.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\LoginCommand.cs",
+              "RelativeToolTip": "Async Command\\AsyncCommand\\LoginCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:35:42.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AsyncCommandBase.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\AsyncCommandBase.cs",
+              "RelativeDocumentMoniker": "Async Command\\AsyncCommand\\AsyncCommandBase.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\AsyncCommandBase.cs",
+              "RelativeToolTip": "Async Command\\AsyncCommand\\AsyncCommandBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:23:19.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Async Command\\AsyncCommand\\MainWindow.xaml",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\MainWindow.xaml",
+              "RelativeToolTip": "Async Command\\AsyncCommand\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-29T15:17:04.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Async Command\\AsyncCommand\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Async Command\\AsyncCommand\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:17:03.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml.cs",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml.cs",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:01:25.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\AssemblyInfo.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\AssemblyInfo.cs",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:01:21.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-28T07:32:49.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomUserControl.xaml",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-24T15:02:13.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindow.xaml",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindow.xaml",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-24T15:02:01.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomUserControl.xaml.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml.cs",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml.cs",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\CustomUserControl.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCIAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:01:50.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindowViewModel.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindowViewModel.cs",
+              "RelativeToolTip": "DependencyProperty_UserControl\\DependencyProperty_UserControl\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:01:57.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CustomControl\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CustomControl\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:42:35.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ModelX 3D.jpg",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\ModelX 3D.jpg",
+              "RelativeDocumentMoniker": "CustomControl\\ModelX 3D.jpg",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\CustomControl\\ModelX 3D.jpg",
+              "RelativeToolTip": "CustomControl\\ModelX 3D.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-12T15:53:53.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Async Command\\AsyncCommand\\AssemblyInfo.cs",
+              "ToolTip": "D:\\Dropbox\\TateAPAC\\Customized Pan\\UI Training\\Custom Control\\CustomControl\\Async Command\\AsyncCommand\\AssemblyInfo.cs",
+              "RelativeToolTip": "Async Command\\AsyncCommand\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:08:59.331Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+﻿<Window x:Class="DependencyProperty_UserControl.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DependencyProperty_UserControl"
+        xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Window.DataContext>
+        <local:MainWindowViewModel></local:MainWindowViewModel>
+    </Window.DataContext>
+    <Grid>
+        <local:CustomUserControl>
+            <i:Interaction.Triggers>
+                <i:EventTrigger EventName="JoinClick">
+                    <i:InvokeCommandAction Command="{Binding JoinGame}"></i:InvokeCommandAction>
+                </i:EventTrigger>
+            </i:Interaction.Triggers>
+            
+            <local:CustomUserControl.Title>
+                <TextBlock Text="Join Game"></TextBlock>
+            </local:CustomUserControl.Title>
+            
+        </local:CustomUserControl>
+    </Grid>
+</Window>

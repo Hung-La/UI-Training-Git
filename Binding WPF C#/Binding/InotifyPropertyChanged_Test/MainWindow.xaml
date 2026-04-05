@@ -1,0 +1,33 @@
+﻿<Window x:Class="InotifyPropertyChanged_Test.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:InotifyPropertyChanged_Test"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="250" Width="300">
+
+    <!--<Window.DataContext>
+        <local:MainWindow></local:MainWindow>
+    </Window.DataContext>-->
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"></RowDefinition>
+            <RowDefinition Height="1*"></RowDefinition>
+            <RowDefinition Height="1*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <TextBox Name="TextBox_Input" VerticalAlignment="Center" Width="250" Height="40" FontSize="16" Text="{Binding BoundText,UpdateSourceTrigger=PropertyChanged, Mode=OneWayToSource}">
+            
+        </TextBox>
+
+        <Button Grid.Row="1" Name="Button_Set" Content="Set" Width="100" Height="40" Click="Button_Set_Click">
+            
+        </Button>
+
+        <TextBlock Grid.Row="2" Name="TextBlock_Result" FontSize="16" VerticalAlignment="Center" HorizontalAlignment="Center" Text="{Binding BoundText}" >
+            
+        </TextBlock>
+        
+        
+    </Grid>
+</Window>

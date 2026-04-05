@@ -1,0 +1,40 @@
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.exe
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.deps.json
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.runtimeconfig.json
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.dll
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.pdb
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\App.g.cs
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding_MarkupCompile.cache
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding_MarkupCompile.lref
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\MainWindow.baml
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.g.resources
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.AssemblyInfoInputs.cache
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.AssemblyInfo.cs
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.csproj.CoreCompileInputs.cache
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.dll
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\refint\Binding.dll
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.pdb
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.genruntimeconfig.cache
+D:\Dropbox\TateAPAC\Customized Pan\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\ref\Binding.dll
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.exe
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.deps.json
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.runtimeconfig.json
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.dll
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\bin\Debug\net8.0-windows\Binding.pdb
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\App.g.cs
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding_MarkupCompile.cache
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding_MarkupCompile.lref
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\MainWindow.baml
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.g.resources
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.AssemblyInfoInputs.cache
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.AssemblyInfo.cs
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.csproj.CoreCompileInputs.cache
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.dll
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\refint\Binding.dll
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.pdb
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\Binding.genruntimeconfig.cache
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\Binding WPF C#\Binding\Binding\obj\Debug\net8.0-windows\ref\Binding.dll

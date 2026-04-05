@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "IValueConverter_Test/1.0.0": {
+        "runtime": {
+          "IValueConverter_Test.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IValueConverter_Test/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

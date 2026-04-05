@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Async Command/AsyncCommand/AsyncCommand.csproj" Id="75a80585-940e-4aeb-8f34-6d65f0b1fa8b" />
+  <Project Path="CustomControl/CustomUserControl.csproj" />
+  <Project Path="DependencyProperty_UserControl/DependencyProperty_UserControl/DependencyProperty_UserControl.csproj" Id="32b8a835-8d8f-40c0-a154-032194341547" />
+</Solution>

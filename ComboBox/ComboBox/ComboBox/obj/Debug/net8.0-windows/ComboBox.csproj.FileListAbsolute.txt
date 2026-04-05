@@ -1,0 +1,4 @@
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\ComboBox\ComboBox\ComboBox\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\ComboBox\ComboBox\ComboBox\obj\Debug\net8.0-windows\App.g.cs
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\ComboBox\ComboBox\ComboBox\obj\Debug\net8.0-windows\ComboBox_MarkupCompile.cache
+D:\Dropbox\TateAPAC\Customized Pan\UI Training\ComboBox\ComboBox\ComboBox\obj\Debug\net8.0-windows\ComboBox_MarkupCompile.lref

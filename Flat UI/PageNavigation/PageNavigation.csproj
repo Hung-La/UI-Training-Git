@@ -1,0 +1,59 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Pages\Account.jpg" />
+    <None Remove="Pages\Bills.jpg" />
+    <None Remove="Pages\Employees.png" />
+    <None Remove="Pages\Files.png" />
+    <None Remove="Pages\Notes.png" />
+    <None Remove="Pages\Reports.png" />
+    <None Remove="Pages\Setting.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Images\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Pages\Account.jpg" />
+    <Resource Include="Pages\Bills.jpg" />
+    <Resource Include="Pages\Employees.png" />
+    <Resource Include="Pages\Files.png" />
+    <Resource Include="Pages\Notes.png" />
+    <Resource Include="Pages\Reports.png" />
+    <Resource Include="Pages\Setting.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Images\Account.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Images\Bills.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Images\Employees.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Images\Files.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Images\Notes.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Images\Reports.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Images\Setting.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
